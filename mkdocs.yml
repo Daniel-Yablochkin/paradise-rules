@@ -1,0 +1,90 @@
+site_name: Правила Paradise
+site_description: Правила ролевого сервера Paradise
+site_url: https://daniel-yablochkin.github.io/paradise-rules/
+
+theme:
+  name: material
+  language: ru
+  font: false
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+  features:
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - navigation.sections
+    - toc.follow
+    - search.highlight
+  logo: assets/logo.png
+  favicon: assets/favicon.svg
+
+extra:
+  generator: false
+
+extra_css:
+  - https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap
+  - assets/extra.css
+extra_javascript:
+  - assets/extra.js
+
+plugins:
+  - search:
+      lang: ru
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+      permalink_title: Ссылка на раздел
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+nav:
+  - Главная: index.md
+  - Термины: terms.md
+  - Правила сервера:
+      - Основные правила:
+          - 1. Общие положения: general.md
+          - 2. Правила проекта: project.md
+          - 3. Аккаунты и персонажи: accounts.md
+          - 4. Никнеймы: nicknames.md
+      - Игровой процесс:
+          - 5. RP-процесс: roleplay.md
+          - 6. Общение: communication.md
+          - 7. Зелёные зоны: greenzones.md
+          - 8. Дорожное поведение: driving.md
+          - 9. IC-INFO: icinfo.md
+      - Фракции:
+          - 10. Криминальная деятельность: crime.md
+          - 11. Государственные организации: government.md
+  - Законодательство штата:
+      - Основные законы:
+          - Конституция: laws/constitution.md
+          - Закон о неприкосновенности: laws/immunity.md
+          - Закон о Сенате: laws/senate.md
+      - Уголовное право:
+          - Уголовный кодекс: laws/criminal.md
+          - Закон об оружии: laws/weapons.md
+      - Административное право:
+          - Административный кодекс: laws/administrative.md
+          - Процессуальный кодекс: laws/procedural.md
+          - Дорожный кодекс: laws/traffic.md
+          - Трудовой кодекс: laws/labor.md
+      - Профессиональная этика:
+          - Этический кодекс: laws/ethics.md
+          - Закон об адвокатуре: laws/lawyers.md
+          - Судебный кодекс: laws/judicial.md
+      - Особые акты:
+          - Кодекс взаимодействия: laws/interaction.md
+          - Закон о Прокуратуре: laws/prosecutor.md
+          - Юрисдикционный акт: laws/jurisdiction.md
